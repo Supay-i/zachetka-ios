@@ -1,0 +1,562 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D89C5D9AFE65C74586AC841A /* ZachetkaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091602DBB7FF6E075631AA41 /* ZachetkaApp.swift */; };
+		F103FB8F28FC1EAAD5B3AE46 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3477BAB224314188DEDB33 /* RootView.swift */; };
+		909DFCC4408809E6EEA94E9B /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73030A291B2A5F1027F85A7 /* Models.swift */; };
+		3EC270E03D810BE1EC4D2722 /* Calculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE01FAA18F5E3AC49C8B2C57 /* Calculator.swift */; };
+		72B46BA859699F4DC08B6C3A /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB26668C6B36E65791345A42 /* Formatting.swift */; };
+		F5A1034958D50BB5154CF8DA /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B79AC95E2CCE4C267624F6C /* DemoData.swift */; };
+		531C35397445BEDFF0169FEE /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3742914DB41D13CC1C0DBE4 /* AppStore.swift */; };
+		CC5B614FD4B0BEA7587155EA /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5F77D3855F21BA1F9C380E /* NotificationManager.swift */; };
+		956DBBDFAA49A5ED40CA1251 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35492E72F8D9AB881892D688 /* Theme.swift */; };
+		5BF897F95E91DD0E0C6AEFC4 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 974AA0A249FA8E1CDF05ED1B /* Components.swift */; };
+		0020A900647E5DCA39B4280E /* SubjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ADAB4D7C8EAA08BDE703D27 /* SubjectsView.swift */; };
+		25CA91B98DCFD4408111CC31 /* SubjectDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 056712CF54CDB1532D79B951 /* SubjectDetailView.swift */; };
+		BB0920D95D3205A9012CFF79 /* PointsEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A91D156D27B9EF4362C061FF /* PointsEntryView.swift */; };
+		65C56F1AFE379ACD1D046F49 /* WorkEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B8B6495F5D2418A8DFAFCD8 /* WorkEditView.swift */; };
+		6DB72D9889D97A080FBE55EF /* SubjectFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29CA6E9993A9CE4B2BDBDE76 /* SubjectFormView.swift */; };
+		86A75F7735B1E37920BCC6AE /* DeadlinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D937C7BFFC6BC9E6197A9D56 /* DeadlinesView.swift */; };
+		75443B486686FC77132995DD /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E339DC43F10A82C1EB2D4F27 /* StatsView.swift */; };
+		D9E7AEB4544C535569C94057 /* StipendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 339FA19902F2B68EA85C1A2B /* StipendView.swift */; };
+		8F2D9C58A240BAA1D1D2137F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91172B1A0F07A7711FE2A6F7 /* SettingsView.swift */; };
+		8E72A026599EAA9AB62B782C /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D035702626AFEDB2DA4E8E11 /* TestSupport.swift */; };
+		2133A8710D11BF87AAA2E871 /* FormattingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF101731A24B71F3A2BFD629 /* FormattingTests.swift */; };
+		F8A8A4BE700D3FA5D3CEEC74 /* GradeScaleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 235F8119E7458557E4A13B55 /* GradeScaleTests.swift */; };
+		DF4BC6638624235EA3AB116A /* CalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A965138ADC138C0EDA80058 /* CalculatorTests.swift */; };
+		8C7346E552A1A23B1AC5F84B /* StipendTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8BEC8A1DCA4A56141259BA7 /* StipendTests.swift */; };
+		3103296DB3EDFF379BC433AB /* TemplateAndDemoDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94E464937BF77282DB399F25 /* TemplateAndDemoDataTests.swift */; };
+		A56FC88376CA407FAC608A27 /* ModelCodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C154D423EEC04AC9725BB3C3 /* ModelCodingTests.swift */; };
+		19D07BCDFDB723567B593699 /* AppStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CE01F164D3213155C7CD630 /* AppStoreTests.swift */; };
+		581CA09FEFFC328BA71F04F4 /* NotificationSchedulingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A39048485D892026ED5DE1E0 /* NotificationSchedulingTests.swift */; };
+		95DEABAF68066661F9593C60 /* ViewSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EC9764BAC2C78E4365887FD /* ViewSmokeTests.swift */; };
+		4C6A99243A8C3541D9ACCFA3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5262EB9E86D7FCD3AB43F941 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6522F983A2D47C8CB2ED1E25 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE6C390CBDE5B28FB35424A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DC0674D569C784312299559;
+			remoteInfo = Zachetka;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		091602DBB7FF6E075631AA41 /* ZachetkaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZachetkaApp.swift; sourceTree = "<group>"; };
+		1D3477BAB224314188DEDB33 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B73030A291B2A5F1027F85A7 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AE01FAA18F5E3AC49C8B2C57 /* Calculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calculator.swift; sourceTree = "<group>"; };
+		AB26668C6B36E65791345A42 /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		9B79AC95E2CCE4C267624F6C /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		F3742914DB41D13CC1C0DBE4 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		2A5F77D3855F21BA1F9C380E /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		35492E72F8D9AB881892D688 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		974AA0A249FA8E1CDF05ED1B /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		4ADAB4D7C8EAA08BDE703D27 /* SubjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectsView.swift; sourceTree = "<group>"; };
+		056712CF54CDB1532D79B951 /* SubjectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectDetailView.swift; sourceTree = "<group>"; };
+		A91D156D27B9EF4362C061FF /* PointsEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointsEntryView.swift; sourceTree = "<group>"; };
+		5B8B6495F5D2418A8DFAFCD8 /* WorkEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkEditView.swift; sourceTree = "<group>"; };
+		29CA6E9993A9CE4B2BDBDE76 /* SubjectFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectFormView.swift; sourceTree = "<group>"; };
+		D937C7BFFC6BC9E6197A9D56 /* DeadlinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadlinesView.swift; sourceTree = "<group>"; };
+		E339DC43F10A82C1EB2D4F27 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		339FA19902F2B68EA85C1A2B /* StipendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StipendView.swift; sourceTree = "<group>"; };
+		91172B1A0F07A7711FE2A6F7 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D035702626AFEDB2DA4E8E11 /* TestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
+		AF101731A24B71F3A2BFD629 /* FormattingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormattingTests.swift; sourceTree = "<group>"; };
+		235F8119E7458557E4A13B55 /* GradeScaleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradeScaleTests.swift; sourceTree = "<group>"; };
+		6A965138ADC138C0EDA80058 /* CalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorTests.swift; sourceTree = "<group>"; };
+		F8BEC8A1DCA4A56141259BA7 /* StipendTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StipendTests.swift; sourceTree = "<group>"; };
+		94E464937BF77282DB399F25 /* TemplateAndDemoDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateAndDemoDataTests.swift; sourceTree = "<group>"; };
+		C154D423EEC04AC9725BB3C3 /* ModelCodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelCodingTests.swift; sourceTree = "<group>"; };
+		8CE01F164D3213155C7CD630 /* AppStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreTests.swift; sourceTree = "<group>"; };
+		A39048485D892026ED5DE1E0 /* NotificationSchedulingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSchedulingTests.swift; sourceTree = "<group>"; };
+		0EC9764BAC2C78E4365887FD /* ViewSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewSmokeTests.swift; sourceTree = "<group>"; };
+		5262EB9E86D7FCD3AB43F941 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		80D7707EDC5526D0733B780A /* Zachetka.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Zachetka.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4134F0D408DD2D10C8B4973B /* ZachetkaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZachetkaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AFB74D6B705FD656F1222456 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		583F51AB09DBE6214071C26F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C1EAFE9181D03DB2B6B8E559 = {
+			isa = PBXGroup;
+			children = (
+				DC32929E2AD5C65CC8946ED7 /* Zachetka */,
+				E5C0AEEE3C78979F92DDF0B6 /* ZachetkaTests */,
+				17A8D6D5CB2807FE255330D8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		17A8D6D5CB2807FE255330D8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				80D7707EDC5526D0733B780A /* Zachetka.app */,
+				4134F0D408DD2D10C8B4973B /* ZachetkaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DC32929E2AD5C65CC8946ED7 /* Zachetka */ = {
+			isa = PBXGroup;
+			children = (
+				1E628B985D5C16EA929DFAC2 /* App */,
+				51ECBFD26627918C5B0D4379 /* Models */,
+				98F6AB59CFE325B19A63DBA3 /* Services */,
+				1448F74C7EAD312ADE49D734 /* Views */,
+				1FA409A2A770D75437995E48 /* Resources */,
+			);
+			path = Zachetka;
+			sourceTree = "<group>";
+		};
+		1E628B985D5C16EA929DFAC2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				091602DBB7FF6E075631AA41 /* ZachetkaApp.swift */,
+				1D3477BAB224314188DEDB33 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		51ECBFD26627918C5B0D4379 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B73030A291B2A5F1027F85A7 /* Models.swift */,
+				AE01FAA18F5E3AC49C8B2C57 /* Calculator.swift */,
+				AB26668C6B36E65791345A42 /* Formatting.swift */,
+				9B79AC95E2CCE4C267624F6C /* DemoData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		98F6AB59CFE325B19A63DBA3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F3742914DB41D13CC1C0DBE4 /* AppStore.swift */,
+				2A5F77D3855F21BA1F9C380E /* NotificationManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1448F74C7EAD312ADE49D734 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				35492E72F8D9AB881892D688 /* Theme.swift */,
+				974AA0A249FA8E1CDF05ED1B /* Components.swift */,
+				4ADAB4D7C8EAA08BDE703D27 /* SubjectsView.swift */,
+				056712CF54CDB1532D79B951 /* SubjectDetailView.swift */,
+				A91D156D27B9EF4362C061FF /* PointsEntryView.swift */,
+				5B8B6495F5D2418A8DFAFCD8 /* WorkEditView.swift */,
+				29CA6E9993A9CE4B2BDBDE76 /* SubjectFormView.swift */,
+				D937C7BFFC6BC9E6197A9D56 /* DeadlinesView.swift */,
+				E339DC43F10A82C1EB2D4F27 /* StatsView.swift */,
+				339FA19902F2B68EA85C1A2B /* StipendView.swift */,
+				91172B1A0F07A7711FE2A6F7 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1FA409A2A770D75437995E48 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5262EB9E86D7FCD3AB43F941 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E5C0AEEE3C78979F92DDF0B6 /* ZachetkaTests */ = {
+			isa = PBXGroup;
+			children = (
+				D035702626AFEDB2DA4E8E11 /* TestSupport.swift */,
+				AF101731A24B71F3A2BFD629 /* FormattingTests.swift */,
+				235F8119E7458557E4A13B55 /* GradeScaleTests.swift */,
+				6A965138ADC138C0EDA80058 /* CalculatorTests.swift */,
+				F8BEC8A1DCA4A56141259BA7 /* StipendTests.swift */,
+				94E464937BF77282DB399F25 /* TemplateAndDemoDataTests.swift */,
+				C154D423EEC04AC9725BB3C3 /* ModelCodingTests.swift */,
+				8CE01F164D3213155C7CD630 /* AppStoreTests.swift */,
+				A39048485D892026ED5DE1E0 /* NotificationSchedulingTests.swift */,
+				0EC9764BAC2C78E4365887FD /* ViewSmokeTests.swift */,
+			);
+			path = ZachetkaTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6DC0674D569C784312299559 /* Zachetka */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6583FBE8B1A4A46954AEAD7E /* Build configuration list for PBXNativeTarget "Zachetka" */;
+			buildPhases = (
+				26782702BC2333A3585B1D9D /* Sources */,
+				AFB74D6B705FD656F1222456 /* Frameworks */,
+				BA52F654A007AEC7C790ADAC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Zachetka;
+			productName = Zachetka;
+			productReference = 80D7707EDC5526D0733B780A /* Zachetka.app */;
+			productType = "com.apple.product-type.application";
+		};
+		853719CB8E2EF01A51415486 /* ZachetkaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D40C39EE3F06AA11F9FD2076 /* Build configuration list for PBXNativeTarget "ZachetkaTests" */;
+			buildPhases = (
+				45D9A2AC1C60F91625C8AE54 /* Sources */,
+				583F51AB09DBE6214071C26F /* Frameworks */,
+				677C3ED467855DDEA8AB8F33 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88B113A5EAF09C1625B69D8A /* PBXTargetDependency */,
+			);
+			name = ZachetkaTests;
+			productName = ZachetkaTests;
+			productReference = 4134F0D408DD2D10C8B4973B /* ZachetkaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BE6C390CBDE5B28FB35424A2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6DC0674D569C784312299559 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					853719CB8E2EF01A51415486 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 6DC0674D569C784312299559;
+					};
+				};
+			};
+			buildConfigurationList = 39A6B6E5BFDB7DCE9E5571CD /* Build configuration list for PBXProject "Zachetka" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = C1EAFE9181D03DB2B6B8E559;
+			productRefGroup = 17A8D6D5CB2807FE255330D8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6DC0674D569C784312299559 /* Zachetka */,
+				853719CB8E2EF01A51415486 /* ZachetkaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BA52F654A007AEC7C790ADAC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C6A99243A8C3541D9ACCFA3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		677C3ED467855DDEA8AB8F33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		26782702BC2333A3585B1D9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D89C5D9AFE65C74586AC841A /* ZachetkaApp.swift in Sources */,
+				F103FB8F28FC1EAAD5B3AE46 /* RootView.swift in Sources */,
+				909DFCC4408809E6EEA94E9B /* Models.swift in Sources */,
+				3EC270E03D810BE1EC4D2722 /* Calculator.swift in Sources */,
+				72B46BA859699F4DC08B6C3A /* Formatting.swift in Sources */,
+				F5A1034958D50BB5154CF8DA /* DemoData.swift in Sources */,
+				531C35397445BEDFF0169FEE /* AppStore.swift in Sources */,
+				CC5B614FD4B0BEA7587155EA /* NotificationManager.swift in Sources */,
+				956DBBDFAA49A5ED40CA1251 /* Theme.swift in Sources */,
+				5BF897F95E91DD0E0C6AEFC4 /* Components.swift in Sources */,
+				0020A900647E5DCA39B4280E /* SubjectsView.swift in Sources */,
+				25CA91B98DCFD4408111CC31 /* SubjectDetailView.swift in Sources */,
+				BB0920D95D3205A9012CFF79 /* PointsEntryView.swift in Sources */,
+				65C56F1AFE379ACD1D046F49 /* WorkEditView.swift in Sources */,
+				6DB72D9889D97A080FBE55EF /* SubjectFormView.swift in Sources */,
+				86A75F7735B1E37920BCC6AE /* DeadlinesView.swift in Sources */,
+				75443B486686FC77132995DD /* StatsView.swift in Sources */,
+				D9E7AEB4544C535569C94057 /* StipendView.swift in Sources */,
+				8F2D9C58A240BAA1D1D2137F /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D9A2AC1C60F91625C8AE54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E72A026599EAA9AB62B782C /* TestSupport.swift in Sources */,
+				2133A8710D11BF87AAA2E871 /* FormattingTests.swift in Sources */,
+				F8A8A4BE700D3FA5D3CEEC74 /* GradeScaleTests.swift in Sources */,
+				DF4BC6638624235EA3AB116A /* CalculatorTests.swift in Sources */,
+				8C7346E552A1A23B1AC5F84B /* StipendTests.swift in Sources */,
+				3103296DB3EDFF379BC433AB /* TemplateAndDemoDataTests.swift in Sources */,
+				A56FC88376CA407FAC608A27 /* ModelCodingTests.swift in Sources */,
+				19D07BCDFDB723567B593699 /* AppStoreTests.swift in Sources */,
+				581CA09FEFFC328BA71F04F4 /* NotificationSchedulingTests.swift in Sources */,
+				95DEABAF68066661F9593C60 /* ViewSmokeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		88B113A5EAF09C1625B69D8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DC0674D569C784312299559 /* Zachetka */;
+			targetProxy = 6522F983A2D47C8CB2ED1E25 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FAEA6FC903EF1C644BFC2ABD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4BA73AE950A201EBD0B2F92F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A5B5F0C0828BFF4BB924D251 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Зачётка";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zachetka;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		66AB0F06F1737D5E00ED4F5B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Зачётка";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zachetka;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		843A2D9FD6B8CBDB2AAF6F88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zachetka.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zachetka.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Zachetka";
+			};
+			name = Debug;
+		};
+		CA547F7499B6DD14B901BCF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zachetka.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zachetka.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Zachetka";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39A6B6E5BFDB7DCE9E5571CD /* Build configuration list for PBXProject "Zachetka" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAEA6FC903EF1C644BFC2ABD /* Debug */,
+				4BA73AE950A201EBD0B2F92F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6583FBE8B1A4A46954AEAD7E /* Build configuration list for PBXNativeTarget "Zachetka" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5B5F0C0828BFF4BB924D251 /* Debug */,
+				66AB0F06F1737D5E00ED4F5B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D40C39EE3F06AA11F9FD2076 /* Build configuration list for PBXNativeTarget "ZachetkaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				843A2D9FD6B8CBDB2AAF6F88 /* Debug */,
+				CA547F7499B6DD14B901BCF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BE6C390CBDE5B28FB35424A2 /* Project object */;
+}
